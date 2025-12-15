@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: radial-gradient(circle, #fed275, #e0f7fa 30%);
+}
+.nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  margin: 0 10px;
+}
+
+.nav-list ul {
+  list-style: none;
+  margin: 10px 20px;
+  padding: 0;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-list ul li {
+  /* ensure no default list markers */
+  list-style: none;
+}
+
+/* icon color helper class */
+.icon-gradient {
+  background: linear-gradient(90deg, #f06, #06f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.icon-gradient:hover {
+  background: linear-gradient(90deg, #06f, #f06);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+.icon-sm {
+  font-size: 0.75rem;
+}
+.icon-md {
+  font-size: 1.65rem;
+}
+  .icon-gradient {
+    /* base gradient: two colors joined so background-position can animate */
+    background: linear-gradient(90deg, #f06 0%, #06f 50%, #f06 100%);
+    background-size: 200% 100%;
+    background-position: 0% 0%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+    transition: background-position 0.45s ease, transform 0.7s ease;
+  }
+
+  .icon-gradient:hover {
+    /* slide the gradient to create the hover color change */
+    background-position: 100% 0%;
+    transform: translateY(-2px) scale(1.03);
+  }
+.icon-xl {
+  font-size: 3rem;
+}
+.nav-list ul li button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #fed275;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.nav-list ul li button:hover {
+  background-color: #b18d39;
+}
+.hero {
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+  max-width: 1250px;
+  height: 400px;
+    margin: 10px 10px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+   }
+
+.heroa {
+    flex: 1;
+    background-color: #dbebf6;
+    padding: 50px 0 50px 100px;
+        display: flex;
+        flex-direction: column;
+        justify-content: left; 
+        text-align: left;
+        align-items: center;
+        color: #1a2b4b;
+            border-radius: 14px 0 0 14px;
+
+  }
+    .nav-list ul li a {
+  text-decoration: none;
+  color: black;
+}
+.nav-list ul li a {
+  text-decoration: none;
+  color: black;
+}
+.nav-list ul li a:hover {
+  text-decoration: underline;
+    transition: ease 0.3s;
+}
+div img {
+    border-radius: 0 14px 14px 0;
+    width: 720px;
+    height: auto;
+    position : relative
+
+    ;
+}
+p {
+        color: #555;
+        margin-bottom: 30px;
+        font-size: 0.9rem;
+        max-width: 300px;
+    }
+    button {
+  padding: 7px 18px;
+  border: none;
+  border-radius: 20px;
+  background-color: #fed275;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #b18d39;
+}
+.img{
+  flex: 1.5;
+          background-image: 
+            linear-gradient(to right, #dbebf6 0%, rgba(219, 235, 246, 0) 25%),
+            url('assets/room.jpg');
+            
+        background-size: cover;
+        background-position: center;
+}
+div h1{
+  text-align: center;
+  margin-top: 50px;
+}
+.features{
+  display: flex;
+  justify-content: center;
+  align-items: center ;
+  text-align: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+/* target the three feature boxes by class (not tag name) */
+.div1, .div2, .div3{
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(161, 161, 161, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+/* better: use a shared class for all feature cards */
+.features > div{ display:flex; flex-direction:column; gap:.75rem; align-items:center; }
+.footer {
+  display: flex;
+  text-align: center;
+  padding: 15px 0;
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  margin: 0 10px;
+  justify-content: space-around;
+}
+/* remove default paragraph margins that can add extra page height */
+.footer p{ margin: 0; 
+justify-content: center;
+align-items: center;}
+
+/* prevent horizontal overflow from accidental large elements */
+html, body{ overflow-x: hidden; }
